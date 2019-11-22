@@ -1,0 +1,1 @@
+Le **wireframe **(ou maquette fonctionnelle) est une representation graphique simplifiée de votre interface utilisateur qui permet de définir les zones, l’organisation générale de l’information et tous les éléments qui devront être présents dans chaque page de façon simple et percutante.
