@@ -1,7 +1,8 @@
 Script SQL
 Un script SQL est un fichier ayant l'extension ".sql" et contenant une suite de requêtes SQL permettant d'effectuer différentes actions lorsqu'il est importé dans l'interface PhpMyAdmin du serveur web. Le fait de créer un script SQL de la base de données que vous souhaitez créer vous permet de pouvoir l'importer n'importe où sans devoir tout recréer manuellement.
 
-`DROP TABLE IF EXISTS appuser;
+
+DROP TABLE IF EXISTS appuser;
 DROP TABLE IF EXISTS GrpUser;
 DROP TABLE IF EXISTS Ng_global;
 DROP TABLE IF EXISTS ExtApp;
@@ -105,4 +106,4 @@ CREATE TABLE ajouter(
    id_appUser INT REFERENCES AppUser(id_appUser),
    id_ngGlobal INT REFERENCES Ng_global(id_ngGlobal),
    PRIMARY KEY(id_appUser, id_ngGlobal)
-);`
+);
