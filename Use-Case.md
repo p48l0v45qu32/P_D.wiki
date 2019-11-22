@@ -1,0 +1,1 @@
+Description graphique de la façon dont les différents utilisateurs échangent avec l’application. Les scénarios en décrivent la séquence des interactions en détail, étape par étape, telles qu'elles sont vues par l'utilisateur
