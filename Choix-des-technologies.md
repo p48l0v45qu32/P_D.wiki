@@ -23,5 +23,7 @@ Les interactions avec la communauté du langage choisie vont être fréquentes e
 source: [[https://www.synbioz.com/blog/quelle-technologie-application-web-metier|]]
 
 > Dans notre projet nous avons fait le choix de  PHP 7.2 comme langage de programmation car c'est un langage très utilisé dans la programmation web, pas vue pendant la formation et pour lequel une monte en compétence s’impose, ce langage est versatile et nous aurons recours pour la partie Backend et frontend.  
+
 > Coté BDD  l'entreprise nous demande de travailler avec MySQL
+
 > Pour le Frontend le choix se porté sur le frammwork Angular, car il est très utilisé professionnellement et il permet un développement des interfaces rapide et simplifie, des nombreuses bibliothèques sont inclues, boostrap, node js, jasmin et everest pour les unit test.    
