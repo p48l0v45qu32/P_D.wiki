@@ -26,4 +26,6 @@ source: [[https://www.synbioz.com/blog/quelle-technologie-application-web-metier
 
 > Coté BDD  l'entreprise nous demande de travailler avec MySQL
 
-> Pour le Frontend le choix se porté sur le frammwork Angular, car il est très utilisé professionnellement et il permet un développement des interfaces rapide et simplifie, des nombreuses bibliothèques sont inclues, boostrap, node js, jasmin et everest pour les unit test.    
+> Pour le Frontend le choix se porté sur le frammwork Angular, car il est très utilisé professionnellement et il permet un développement des interfaces rapide et simplifie, des nombreuses bibliothèques sont inclues, boostrap, node js, jasmin et everest pour les unit test. 
+
+> Les IDE choisis sont ATOM et VISUAL STUDIO CODE   
